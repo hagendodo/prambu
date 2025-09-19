@@ -21,7 +21,7 @@ Mendukung connect server, register, edit, dan delete server via menu interaktif 
 1. Clone repo:
 
 ```bash
-git clone https://github.com/<username>/prambu.git
+git clone https://github.com/hagendodo/prambu.git
 cd prambu
 ````
 
